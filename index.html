@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>File Manager privacy policy | HiveCrawl Studio</title>
+<meta name="description" content="Privacy policy for File Manager by HiveCrawl Studio. The app has no internet permission, no ads, no analytics and no accounts.">
+<meta name="theme-color" content="#F6F5FA">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/figtree-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Figtree;font-weight:500;src:url(assets/figtree-medium.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:700;src:url(assets/figtree-bold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Figtree;font-weight:800;src:url(assets/figtree-extrabold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Icons;src:url(assets/icons.woff2) format("woff2");font-display:block}
+:root{color-scheme:light;--bg:#F6F5FA;--s1:#fff;--s2:#EEEDF4;--ink:#15141C;--mut:#5E5C6B;--line:#E2E0EA;--pri:#3A3FD6;--onpri:#fff;--pric:#E2E1FF;--onpric:#1A1C6B;--terc:#FFE6D9;--onterc:#4A1C06;--ter:#B9461A;--ok:#1E7A46;--okc:#DDF2E4;--err:#BA1A1A;--errc:#FFDAD6;--fold:#A86B12;--foldc:#FFF0CC;--shadow:0 14px 40px rgba(28,26,80,.10)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#000;--s1:#111115;--s2:#1B1B21;--ink:#F3F2F7;--mut:#A09EAD;--line:#2A2930;--pri:#B9BCFF;--onpri:#151870;--pric:#272B68;--onpric:#E2E1FF;--terc:#2A160C;--onterc:#FFDCCB;--ter:#FFA27A;--ok:#6EDC9A;--okc:#12241A;--err:#FFB4AB;--errc:#2E1A18;--fold:#FFD27A;--foldc:#2A2213;--shadow:none}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#000;--s1:#111115;--s2:#1B1B21;--ink:#F3F2F7;--mut:#A09EAD;--line:#2A2930;--pri:#B9BCFF;--onpri:#151870;--pric:#272B68;--onpric:#E2E1FF;--terc:#2A160C;--onterc:#FFDCCB;--ter:#FFA27A;--ok:#6EDC9A;--okc:#12241A;--err:#FFB4AB;--errc:#2E1A18;--fold:#FFD27A;--foldc:#2A2213;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Figtree,system-ui,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.i{font-family:Icons;font-weight:400;font-style:normal;line-height:1;font-size:24px;flex:none;-webkit-user-select:none;user-select:none}
+h1,h2,h3,p,ul{margin:0}
+h1{font-weight:800;font-size:clamp(42px,9vw,84px);line-height:1;letter-spacing:-.04em}
+h2{font-weight:800;font-size:clamp(27px,4.6vw,38px);line-height:1.12;letter-spacing:-.028em}
+h3{font-weight:700;font-size:20px;line-height:1.3;letter-spacing:-.01em}
+a{color:var(--pri);text-underline-offset:3px}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--pri);outline-offset:3px}
+.mut{color:var(--mut)}
+header{display:flex;align-items:center;gap:12px;padding:20px 0}
+header img{width:40px;height:40px;border-radius:11px;display:block}
+header strong{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.ok{display:inline-flex;align-items:center;gap:6px;background:var(--okc);color:var(--ok);font-weight:700;font-size:14px;padding:5px 12px 5px 9px;border-radius:99px}
+.ok .i{font-size:17px}
+#theme{margin-left:auto;width:48px;height:48px;border-radius:50%;background:var(--s2);display:none;place-items:center}
+.js #theme{display:grid}
+.hero{display:grid;grid-template-columns:1fr 250px;align-items:center;gap:32px;padding:44px 0 60px}
+.hero em{font-style:normal;color:var(--pri)}
+.hero p{font-size:20px;line-height:1.5;color:var(--mut);max-width:34em;margin-top:22px}
+.badge{position:relative;width:250px;height:250px}
+.badge svg{position:absolute;inset:0;width:100%;height:100%}
+.badge .o{fill:var(--pric)}.badge .n{fill:var(--pri)}
+.badge .i{position:absolute;inset:0;display:grid;place-items:center;font-size:76px;color:var(--onpri)}
+section{padding:0 0 64px}
+section>h2+p{margin-top:10px;max-width:40em}
+.play{background:var(--s1);border-radius:32px;padding:26px;margin-top:24px;box-shadow:var(--shadow)}
+.stage{position:relative;display:grid;grid-template-columns:1fr 210px;gap:44px}
+.phone{border:3px solid var(--ink);border-radius:30px;padding:16px;background:var(--bg)}
+.cap{font-weight:700;font-size:15px;color:var(--mut);padding:0 4px 12px}
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.spot{border-radius:22px;background:var(--s1);min-height:164px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;text-align:center;font-weight:700;font-size:15px;line-height:1.25;transition:background .25s}
+.spot .i{font-size:26px;color:var(--mut)}
+.spot.on{background:var(--pric);color:var(--onpric)}.spot.on .i{color:inherit}
+.out{border:2px dashed var(--line);border-radius:30px;padding:16px;display:flex;flex-direction:column}
+.out .spot{flex:1;background:none}.out .spot.on{background:var(--terc);color:var(--onterc)}
+#file{position:absolute;left:0;top:0;width:60px;height:60px;border-radius:18px;background:var(--pri);color:var(--onpri);display:none;place-items:center;box-shadow:0 10px 24px rgba(28,26,80,.3);transition:transform .7s cubic-bezier(.3,1.3,.5,1);z-index:2;pointer-events:none}
+.js #file{display:grid}
+#file.no{background:var(--err);color:var(--bg)}
+.acts{display:none;flex-wrap:wrap;gap:10px;margin-top:22px}
+.js .acts{display:flex}
+.acts button,.seg button{min-height:48px;padding:0 18px;border-radius:24px;font-weight:700;font-size:16px;background:var(--s2);display:inline-flex;align-items:center;gap:8px}
+.acts .i{font-size:20px}
+.acts [aria-pressed=true],.seg [aria-pressed=true]{background:var(--pri);color:var(--onpri)}
+#say{margin-top:18px;min-height:5.2em;max-width:44em}
+#say b{display:block;font-weight:800;font-size:20px;letter-spacing:-.01em}
+#say.no b{color:var(--err)}
+.perms{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+details{background:var(--s1);border-radius:24px;overflow:hidden}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 18px;min-height:80px;font-weight:700;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline-offset:-4px;border-radius:24px}
+summary>.i:first-child{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--pric);color:var(--onpric)}
+summary>.i:last-child{margin-left:auto;color:var(--mut);transition:transform .2s}
+details[open] summary>.i:last-child{transform:rotate(180deg)}
+.in{padding:0 18px 20px 80px}
+.in p+p{margin-top:10px}
+.in b{font-weight:700}
+.bar{display:none;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.js .bar{display:flex}
+.seg{display:inline-flex;gap:4px;background:var(--s2);border-radius:28px;padding:4px}
+.seg button{background:none}
+.doc{background:var(--s1);border-radius:32px;padding:clamp(24px,5vw,48px);margin-top:22px;box-shadow:var(--shadow)}
+.doc>div{max-width:43em}
+.doc h3{margin:34px 0 8px;font-weight:800;font-size:22px}
+.doc h3:first-of-type{margin-top:24px}
+.doc p+p,.doc ul+p,.doc p+ul{margin-top:12px}
+.doc ul{padding-left:1.2em}.doc li{margin:7px 0}.doc li::marker{color:var(--pri)}
+.doc strong{font-weight:700}
+footer{padding:0 0 48px;color:var(--mut);font-size:15px}
+[hidden]{display:none!important}
+@media (max-width:760px){
+.hero{grid-template-columns:1fr;gap:28px;padding:24px 0 48px}.badge{width:150px;height:150px;order:-1}.badge .i{font-size:48px}
+.play{padding:16px;border-radius:28px}.stage{grid-template-columns:1fr;gap:26px}.phone{padding:12px}.spots{gap:8px}.spot{min-height:142px;font-size:14px}.out .spot{min-height:150px}
+.perms{grid-template-columns:1fr}.in{padding-left:18px}}
+@media (max-width:420px){header .ok{display:none}}
+@media (prefers-reduced-motion:no-preference){.badge .o{animation:t 60s linear infinite;transform-origin:center}@keyframes t{to{transform:rotate(1turn)}}#file.no{animation:s .4s}@keyframes s{25%{translate:-9px}50%{translate:8px}75%{translate:-5px}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{.play,#theme,.bar,.badge{display:none!important}.doc{box-shadow:none;padding:0}}
+</style>
+<script>
+document.documentElement.classList.add('js');
+try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header><img src="assets/icon.svg" alt=""><strong>File Manager</strong><span class="ok"><i class="i" aria-hidden="true">&#xE9E0;</i>Offline</span>
+<button id="theme" type="button" aria-label="Switch to dark theme"><i class="i" aria-hidden="true">&#xE51C;</i></button></header>
+<main>
+<div class="hero"><div><h1>Your files stay <em>on your phone.</em></h1>
+<p>File Manager has no internet permission. It has no ads, no analytics and no accounts, and we collect nothing about you.</p></div>
+<div class="badge" aria-hidden="true"><svg viewBox="0 0 200 200"><path class="o" d="M197.5 100.0L197.3 102.5L196.6 105.1L195.6 107.5L194.2 109.9L192.6 112.2L190.9 114.4L189.1 116.5L187.3 118.6L185.7 120.6L184.2 122.6L183.1 124.6L182.2 126.7L181.7 128.9L181.4 131.3L181.4 133.7L181.5 136.3L181.7 139.0L182.0 141.8L182.1 144.6L182.1 147.4L181.8 150.1L181.2 152.7L180.2 155.1L178.9 157.3L177.2 159.3L175.2 160.9L172.9 162.3L170.4 163.4L167.8 164.3L165.1 165.1L162.3 165.7L159.7 166.3L157.2 167.0L154.9 167.8L152.8 168.8L150.8 170.0L149.1 171.4L147.5 173.1L146.0 175.1L144.6 177.3L143.2 179.6L141.8 182.0L140.2 184.3L138.5 186.6L136.7 188.6L134.7 190.4L132.5 191.7L130.1 192.7L127.6 193.3L125.0 193.5L122.4 193.3L119.7 192.7L117.0 191.9L114.4 190.9L111.8 189.8L109.3 188.8L106.9 187.8L104.6 187.1L102.3 186.6L100.0 186.5L97.7 186.6L95.4 187.1L93.1 187.8L90.7 188.8L88.2 189.8L85.6 190.9L83.0 191.9L80.3 192.7L77.6 193.3L75.0 193.5L72.4 193.3L69.9 192.7L67.5 191.7L65.3 190.4L63.3 188.6L61.5 186.6L59.8 184.3L58.2 182.0L56.8 179.6L55.4 177.3L54.0 175.1L52.5 173.1L50.9 171.4L49.2 170.0L47.2 168.8L45.1 167.8L42.8 167.0L40.3 166.3L37.7 165.7L34.9 165.1L32.2 164.3L29.6 163.4L27.1 162.3L24.8 160.9L22.8 159.3L21.1 157.3L19.8 155.1L18.8 152.7L18.2 150.1L17.9 147.4L17.9 144.6L18.0 141.8L18.3 139.0L18.5 136.3L18.6 133.7L18.6 131.3L18.3 128.9L17.8 126.7L16.9 124.6L15.8 122.6L14.3 120.6L12.7 118.6L10.9 116.5L9.1 114.4L7.4 112.2L5.8 109.9L4.4 107.5L3.4 105.1L2.7 102.5L2.5 100.0L2.7 97.5L3.4 94.9L4.4 92.5L5.8 90.1L7.4 87.8L9.1 85.6L10.9 83.5L12.7 81.4L14.3 79.4L15.8 77.4L16.9 75.4L17.8 73.3L18.3 71.1L18.6 68.7L18.6 66.3L18.5 63.7L18.3 61.0L18.0 58.2L17.9 55.4L17.9 52.6L18.2 49.9L18.8 47.3L19.8 44.9L21.1 42.7L22.8 40.7L24.8 39.1L27.1 37.7L29.6 36.6L32.2 35.7L34.9 34.9L37.7 34.3L40.3 33.7L42.8 33.0L45.1 32.2L47.2 31.2L49.2 30.0L50.9 28.6L52.5 26.9L54.0 24.9L55.4 22.7L56.8 20.4L58.2 18.0L59.8 15.7L61.5 13.4L63.3 11.4L65.3 9.6L67.5 8.3L69.9 7.3L72.4 6.7L75.0 6.5L77.6 6.7L80.3 7.3L83.0 8.1L85.6 9.1L88.2 10.2L90.7 11.2L93.1 12.2L95.4 12.9L97.7 13.4L100.0 13.5L102.3 13.4L104.6 12.9L106.9 12.2L109.3 11.2L111.8 10.2L114.4 9.1L117.0 8.1L119.7 7.3L122.4 6.7L125.0 6.5L127.6 6.7L130.1 7.3L132.5 8.3L134.7 9.6L136.7 11.4L138.5 13.4L140.2 15.7L141.8 18.0L143.2 20.4L144.6 22.7L146.0 24.9L147.5 26.9L149.1 28.6L150.8 30.0L152.8 31.2L154.9 32.2L157.2 33.0L159.7 33.7L162.3 34.3L165.1 34.9L167.8 35.7L170.4 36.6L172.9 37.7L175.2 39.1L177.2 40.7L178.9 42.7L180.2 44.9L181.2 47.3L181.8 49.9L182.1 52.6L182.1 55.4L182.0 58.2L181.7 61.0L181.5 63.7L181.4 66.3L181.4 68.7L181.7 71.1L182.2 73.3L183.1 75.4L184.2 77.4L185.7 79.4L187.3 81.4L189.1 83.5L190.9 85.6L192.6 87.8L194.2 90.1L195.6 92.5L196.6 94.9L197.3 97.5Z"/></svg><svg viewBox="0 0 200 200"><path class="n" d="M158.3 100.0L158.4 101.5L158.7 103.1L159.2 104.7L159.8 106.3L160.5 108.0L161.2 109.7L161.9 111.5L162.5 113.3L162.8 115.1L163.0 116.9L162.9 118.6L162.5 120.3L161.8 121.9L160.9 123.4L159.7 124.7L158.3 126.0L156.8 127.1L155.2 128.1L153.6 129.1L152.1 130.1L150.6 131.0L149.3 132.0L148.1 133.1L147.1 134.3L146.3 135.6L145.7 137.0L145.1 138.6L144.7 140.2L144.3 142.0L143.8 143.8L143.3 145.7L142.7 147.5L142.0 149.1L141.0 150.7L139.9 152.0L138.6 153.2L137.2 154.1L135.5 154.7L133.8 155.1L131.9 155.3L130.0 155.3L128.1 155.2L126.3 155.1L124.5 154.9L122.7 154.9L121.1 154.9L119.5 155.1L118.0 155.4L116.6 156.0L115.2 156.8L113.9 157.7L112.5 158.8L111.1 160.0L109.7 161.2L108.2 162.4L106.7 163.5L105.1 164.4L103.4 165.1L101.7 165.6L100.0 165.7L98.3 165.6L96.6 165.1L94.9 164.4L93.3 163.5L91.8 162.4L90.3 161.2L88.9 160.0L87.5 158.8L86.1 157.7L84.8 156.8L83.4 156.0L82.0 155.4L80.5 155.1L78.9 154.9L77.3 154.9L75.5 154.9L73.7 155.1L71.9 155.2L70.0 155.3L68.1 155.3L66.2 155.1L64.5 154.7L62.8 154.1L61.4 153.2L60.1 152.0L59.0 150.7L58.0 149.1L57.3 147.5L56.7 145.7L56.2 143.8L55.7 142.0L55.3 140.2L54.9 138.6L54.3 137.0L53.7 135.6L52.9 134.3L51.9 133.1L50.7 132.0L49.4 131.0L47.9 130.1L46.4 129.1L44.8 128.1L43.2 127.1L41.7 126.0L40.3 124.7L39.1 123.4L38.2 121.9L37.5 120.3L37.1 118.6L37.0 116.9L37.2 115.1L37.5 113.3L38.1 111.5L38.8 109.7L39.5 108.0L40.2 106.3L40.8 104.7L41.3 103.1L41.6 101.5L41.7 100.0L41.6 98.5L41.3 96.9L40.8 95.3L40.2 93.7L39.5 92.0L38.8 90.3L38.1 88.5L37.5 86.7L37.2 84.9L37.0 83.1L37.1 81.4L37.5 79.7L38.2 78.1L39.1 76.6L40.3 75.3L41.7 74.0L43.2 72.9L44.8 71.9L46.4 70.9L47.9 69.9L49.4 69.0L50.7 68.0L51.9 66.9L52.9 65.7L53.7 64.4L54.3 63.0L54.9 61.4L55.3 59.8L55.7 58.0L56.2 56.2L56.7 54.3L57.3 52.5L58.0 50.9L59.0 49.3L60.1 48.0L61.4 46.8L62.8 45.9L64.5 45.3L66.2 44.9L68.1 44.7L70.0 44.7L71.9 44.8L73.7 44.9L75.5 45.1L77.3 45.1L78.9 45.1L80.5 44.9L82.0 44.6L83.4 44.0L84.8 43.2L86.1 42.3L87.5 41.2L88.9 40.0L90.3 38.8L91.8 37.6L93.3 36.5L94.9 35.6L96.6 34.9L98.3 34.4L100.0 34.3L101.7 34.4L103.4 34.9L105.1 35.6L106.7 36.5L108.2 37.6L109.7 38.8L111.1 40.0L112.5 41.2L113.9 42.3L115.2 43.2L116.6 44.0L118.0 44.6L119.5 44.9L121.1 45.1L122.7 45.1L124.5 45.1L126.3 44.9L128.1 44.8L130.0 44.7L131.9 44.7L133.8 44.9L135.5 45.3L137.2 45.9L138.6 46.8L139.9 48.0L141.0 49.3L142.0 50.9L142.7 52.5L143.3 54.3L143.8 56.2L144.3 58.0L144.7 59.8L145.1 61.4L145.7 63.0L146.3 64.4L147.1 65.7L148.1 66.9L149.3 68.0L150.6 69.0L152.1 69.9L153.6 70.9L155.2 71.9L156.8 72.9L158.3 74.0L159.7 75.3L160.9 76.6L161.8 78.1L162.5 79.7L162.9 81.4L163.0 83.1L162.8 84.9L162.5 86.7L161.9 88.5L161.2 90.3L160.5 92.0L159.8 93.7L159.2 95.3L158.7 96.9L158.4 98.5Z"/></svg><i class="i">&#xE899;</i></div></div>
+
+<section aria-labelledby="follow"><h2 id="follow">Follow a file</h2>
+<p class="mut">Pick an action and see where the file ends up. Then try sending it to us.</p>
+<div class="play"><div class="stage" id="stage">
+<div class="phone"><div class="cap">Your phone</div><div class="spots">
+<div class="spot on" data-spot="folder"><i class="i" aria-hidden="true">&#xE2C7;</i>Your folder</div>
+<div class="spot" data-spot="vault"><i class="i" aria-hidden="true">&#xE899;</i>Vault</div>
+<div class="spot" data-spot="trash"><i class="i" aria-hidden="true">&#xE92E;</i>Trash</div></div></div>
+<div class="out"><div class="cap">Outside the app</div><div class="spot" data-spot="app"><i class="i" aria-hidden="true">&#xE80D;</i>An app you choose</div></div>
+<div id="file" aria-hidden="true"><i class="i">&#xE3F4;</i></div></div>
+<div class="acts" role="group" aria-label="What happens to the file">
+<button type="button" data-a="open" aria-pressed="true"><i class="i" aria-hidden="true">&#xE2C8;</i>Open</button>
+<button type="button" data-a="vault" aria-pressed="false"><i class="i" aria-hidden="true">&#xE899;</i>Move to Vault</button>
+<button type="button" data-a="trash" aria-pressed="false"><i class="i" aria-hidden="true">&#xE92E;</i>Delete</button>
+<button type="button" data-a="share" aria-pressed="false"><i class="i" aria-hidden="true">&#xE80D;</i>Share</button>
+<button type="button" data-a="us" aria-pressed="false"><i class="i" aria-hidden="true">&#xE163;</i>Send it to us</button></div>
+<div id="say" aria-live="polite"><b>It stays where it is.</b>File Manager reads the file on your phone to show it. No copy goes anywhere.</div>
+</div></section>
+
+<section aria-labelledby="perm"><h2 id="perm">What the app asks for, and why</h2>
+<p class="mut">Open a permission to see its job and what happens without it.</p>
+<div class="perms">
+<details open><summary><i class="i" aria-hidden="true">&#xE2C7;</i>All files access<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Lets you browse, search, copy, move and delete your files. Older Android versions call this storage access.</p><p><b>Without it:</b> the app cannot manage your files, which is its main job.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE413;</i>Photos, videos and audio<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Used for thumbnails, media categories and the built-in viewers.</p><p><b>Without it:</b> All files access already covers these files on newer Android versions.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE5C3;</i>List of installed apps<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Labels app folders, shows whether an APK is already installed, and finds files left by apps you removed. The list is read on your phone and never sent.</p><p><b>Good to know:</b> Android grants this at install, without a prompt.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE7F5;</i>Notifications<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Show the progress of copies and moves, and controls for audio.</p><p><b>Without it:</b> everything still works. You will not see that progress in the notification shade.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE627;</i>Work in the background<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Keeps a long copy or your music running when you leave the app or turn the screen off.</p><p><b>Good to know:</b> it runs only for a transfer or playback you started.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE90D;</i>Fingerprint or screen lock<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Unlocks the Vault and confirms permanent deletion. Android does the check and tells the app only whether it passed. The app never sees your fingerprint or PIN.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE405;</i>Change system settings<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Asked for only if you set an audio file as a ringtone, notification or alarm sound.</p><p><b>Without it:</b> only that one feature is unavailable.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xF2CD;</i>Install apps<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Lets you open an APK you tapped. Android’s own installer always asks you before anything is installed.</p><p><b>Without it:</b> you cannot install APKs from this app.</p></div></details>
+<details><summary><i class="i" aria-hidden="true">&#xE648;</i>Network state<i class="i" aria-hidden="true">&#xE5CF;</i></summary><div class="in"><p>Added by a library the app uses. It can only tell whether the phone has a connection. It cannot send or receive data.</p></div></details>
+</div></section>
+
+<section aria-labelledby="policy">
+<div class="bar"><h2>Privacy policy</h2><div class="seg" role="group" aria-label="Policy length"><button type="button" data-v="full" aria-pressed="true">Full policy</button><button type="button" data-v="short" aria-pressed="false">Short version</button></div></div>
+<div class="doc" id="short" hidden><div><h3>In one minute</h3><ul>
+<li>We collect nothing. The app cannot connect to the internet.</li>
+<li>Your settings, history, Trash and Vault stay on your phone.</li>
+<li>Vault files are encrypted, and the key cannot leave your phone.</li>
+<li>A file leaves the app only when you share it or open it in another app.</li>
+<li>Uninstalling removes the app’s data, including the Vault. Move your Vault files out first.</li></ul>
+<p class="mut">This is a summary. The full policy is the one that applies.</p></div></div>
+<div class="doc" id="full"><div>
+<h2 id="policy">File Manager privacy policy</h2>
+<p class="mut" style="margin-top:10px">Effective 30 December 2026</p>
+<p>This policy covers the Android app File Manager (<span style="overflow-wrap:anywhere">com.hivecrawlstudio.filemanager</span>), made by HiveCrawl Studio (“we”, “us”).</p>
+<h3>What we collect</h3>
+<p>Nothing. File Manager has no internet permission, so it cannot send your files or any data about you to us or anyone else. It has no ads, analytics or accounts. We do not sell or share personal data, because we never receive any.</p>
+<h3>What the app accesses on your phone</h3>
+<p>To do its job, the app reads the files you manage and the list of installed apps. Both are used only on your phone.</p>
+<ul>
+<li><strong>Files and media:</strong> to browse, search, preview, copy, move, compress and delete your files.</li>
+<li><strong>Installed apps:</strong> to label app folders, show whether an APK is installed, and find files left by removed apps.</li>
+<li><strong>Notifications and background work:</strong> to keep copies and audio running and show their progress.</li>
+<li><strong>Fingerprint or screen lock:</strong> to unlock the Vault and confirm permanent deletion. Android does the check. The app never sees your fingerprint or PIN.</li>
+<li><strong>System settings:</strong> only if you set a file as a ringtone, notification or alarm sound.</li>
+<li><strong>Installing apps:</strong> only when you tap an APK, and always through Android’s own installer.</li>
+<li><strong>Network state:</strong> added by a library. It cannot send or receive data.</li>
+<li><strong>Shizuku (optional):</strong> if you use the separate Shizuku app and allow it, File Manager can open folders that Android restricts. This also happens only on your phone.</li></ul>
+<h3>What stays on your phone</h3>
+<p>The app keeps your settings, bookmarks, tags, recent files, search history, open tabs, thumbnails, Trash and Vault on your phone. Crash logs are saved there too, and are never sent automatically.</p>
+<h3>Vault</h3>
+<p>Vault files are encrypted with AES-256. The key is held by the Android Keystore and cannot be exported, so neither we nor anyone else can recover your Vault files for you. When you view a Vault file, the app makes a temporary decrypted copy in its private storage and then clears it.</p>
+<h3>Sharing</h3>
+<p>A file or crash log leaves the app only when you share it or open it in another app. That app’s own privacy policy then applies.</p>
+<h3>Backups and new phones</h3>
+<p>The app’s data is not included in cloud backups. Moving to a new phone can copy your settings, but not your Vault, Trash or history.</p>
+<h3>Keeping and deleting data</h3>
+<ul>
+<li>Trash keeps deleted files for 30 days unless you choose another period. You can empty it at any time.</li>
+<li>You can clear crash logs, thumbnails and search history in the app.</li>
+<li>Uninstalling removes the app’s data, including the Vault. Trash on an SD card or USB drive may remain in a hidden folder on that drive.</li></ul>
+<p><strong>Before you uninstall,</strong> move files out of the Vault and restore anything you need from Trash. They cannot be recovered afterwards.</p>
+<h3>Children</h3>
+<p>The app collects no data from anyone, including children.</p>
+<h3>This web page</h3>
+<p>This page is separate from the app. It uses no cookies or analytics. If you change the theme, your browser remembers that choice. GitHub hosts the page and may log visits under its own privacy statement.</p>
+<h3>Changes</h3>
+<p>If this policy changes, we will update this page and the date at the top.</p>
+<h3 id="contact">Contact</h3>
+<p>HiveCrawl Studio<br><a href="mailto:contact@hivecrawlstudio.com">contact@hivecrawlstudio.com</a></p>
+</div></div></section>
+</main>
+<footer>© 2026 HiveCrawl Studio</footer>
+</div>
+<script>
+(function(){
+var d=document,root=d.documentElement,q=function(s){return d.querySelector(s)},all=function(s){return [].slice.call(d.querySelectorAll(s))};
+var tb=q('#theme'),mq=matchMedia('(prefers-color-scheme:dark)');
+function dark(){return root.dataset.theme?root.dataset.theme==='dark':mq.matches}
+function paint(){var k=dark();tb.firstChild.textContent=k?'\uE518':'\uE51C';tb.setAttribute('aria-label',k?'Switch to light theme':'Switch to dark theme');q('meta[name=theme-color]').content=k?'#000000':'#F6F5FA'}
+tb.onclick=function(){root.dataset.theme=dark()?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}paint()};
+mq.addEventListener('change',paint);paint();
+
+var file=q('#file'),stage=q('#stage'),say=q('#say'),at='folder',timer;
+var A={
+open:['folder','\uE3F4','It stays where it is.','File Manager reads the file on your phone to show it. No copy goes anywhere.'],
+vault:['vault','\uE899','Encrypted, still on your phone.','The file is locked with AES-256. The key is kept by your phone and cannot be exported, not even by us.'],
+trash:['trash','\uE92E','In Trash for 30 days.','You can restore it until then, or choose a different period in Settings. After that it is deleted for good.'],
+share:['app','\uE80D','It leaves because you sent it.','Share is your choice, every time. The app you pick receives the file, and its privacy policy applies.'],
+us:['folder','\uE648','It can’t reach us.','File Manager has no internet permission, so there is no way for it to send us your file.']};
+function pos(name){var s=q('[data-spot='+name+']').getBoundingClientRect(),b=stage.getBoundingClientRect();return [s.left-b.left+(s.width-60)/2,s.top-b.top+14]}
+function put(x,y){file.style.transform='translate('+x+'px,'+y+'px)'}
+function go(name){at=name;var p=pos(name);put(p[0],p[1]);all('[data-spot]').forEach(function(s){s.classList.toggle('on',s.dataset.spot===name)})}
+function edge(){var p=q('.phone').getBoundingClientRect(),b=stage.getBoundingClientRect(),o=q('.out').getBoundingClientRect();
+return o.top>=p.bottom?[p.left-b.left+p.width/2-30,p.bottom-b.top-52]:[p.right-b.left-52,p.top-b.top+p.height/2-30]}
+all('[data-a]').forEach(function(b){b.onclick=function(){
+clearTimeout(timer);var k=b.dataset.a,a=A[k];
+all('[data-a]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+file.classList.remove('no');file.firstChild.textContent=k==='open'?'\uE3F4':a[1];say.className=k==='us'?'no':'';
+say.innerHTML='';var h=d.createElement('b');h.textContent=a[2];say.append(h,a[3]);
+if(k==='us'){var e=edge();put(e[0],e[1]);timer=setTimeout(function(){file.classList.add('no');timer=setTimeout(function(){file.classList.remove('no');file.firstChild.textContent='\uE3F4';go('folder')},1100)},600)}
+else go(a[0])}});
+function still(){file.style.transition='none';go(at);file.offsetWidth;file.style.transition=''}
+still();addEventListener('resize',still);if(d.fonts)d.fonts.ready.then(still);
+
+all('[data-v]').forEach(function(b){b.onclick=function(){all('[data-v]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});q('#full').hidden=b.dataset.v!=='full';q('#short').hidden=b.dataset.v!=='short'}});
+})();
+</script>
+</body>
+</html>
